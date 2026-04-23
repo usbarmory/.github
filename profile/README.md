@@ -24,9 +24,9 @@ HERITAGE
 OPEN SOURCE
 ───────────────────────────────────────────────────────────────────────────────
 
-┌────────────┐ ┌─ MK I ──┐  ┌─ crucible   ┌ mxc-scc2       boot-transparency ─┐
-│ USB ARMORY ├─┐         ├──┘             ┌ mxs-dcp                           │
-└────────────┘ └─ MK II ─┘  └─ interlock ─┴ caam-keyblob   ┌──────── go-boot ─┘
+┌────────────┐ ┌─ MK I ──┐  ┌─ crucible   ┌─ mxc-scc2      boot-transparency ─┐
+│ USB ARMORY ├─┐         ├──┘             ┌─ mxs-dcp                          │
+└────────────┘ └─ MK II ─┘  └─ interlock ─┴─ caam-keyblob  ┌──────── go-boot ─┘
                     │                                      │ ┌────── kotama
  Armory Boot  ──────┘             ┌────────┐    ┌─ amd64 ──┘ │
  Armory Drive ──────┘ ─── arm ────┤ TAMAGO ├────┼─ arm64     │
