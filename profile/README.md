@@ -25,8 +25,8 @@ OPEN SOURCE
 ───────────────────────────────────────────────────────────────────────────────
 
 ┌────────────┐ ┌─ MK I ──┐  ┌─ crucible   ┌─ mxc-scc2      boot-transparency ─┐
-│ USB ARMORY ├─┐         ├──┘             ┌─ mxs-dcp                          │
-└────────────┘ └─ MK II ─┘  └─ interlock ─┴─ caam-keyblob  ┌──────── go-boot ─┘
+│ USB ARMORY ├─┐         ├──┘             ┌─ mxs-dcp       ┌──────── go-boot ─┘
+└────────────┘ └─ MK II ─┘  └─ interlock ─┴─ caam-keyblob  ┌──────── eggshell
                     │                                      │ ┌────── kotama
  Armory Boot  ──────┘             ┌────────┐    ┌─ amd64 ──┘ │
  Armory Drive ──────┘ ─── arm ────┤ TAMAGO ├────┼─ arm64     │
